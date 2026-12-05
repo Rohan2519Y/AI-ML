@@ -1,0 +1,9 @@
+# GPU build of TensorFlow (CUDA 13). Needed for RTX 50-series cards.
+# Do NOT also "pip install tensorflow": it overwrites this package's files.
+tensorflow-cuda13[and-cuda]==2.22.0
+
+# Used by the other scripts in this folder
+numpy
+pandas
+matplotlib
+streamlit
