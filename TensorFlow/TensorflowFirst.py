@@ -46,7 +46,7 @@ import tensorflow as tf
 
 
 
-x = tf.Variable(100)
-print("Before : ", x.numpy())
-x.assign(200)
-print("After : ", x.numpy())
+# x = tf.Variable(100)
+# print("Before : ", x.numpy())
+# x.assign(200)
+# print("After : ", x.numpy())
