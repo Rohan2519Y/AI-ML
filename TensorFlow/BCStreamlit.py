@@ -103,7 +103,7 @@ if "selected_path1" in st.session_state and  "selected_path2" in st.session_stat
             )
 
     if st.session_state.get("trained_on") != (path1, path2):
-        model.fit(X_train, Y_train, epochs=500, verbose=0, callbacks=[StreamlitCallback()])
+        model.fit(X_train, Y_train, epochs=100, verbose=0, callbacks=[StreamlitCallback()])
         st.session_state.model = model
         st.session_state.trained_on = (path1, path2)
     model = st.session_state.model
